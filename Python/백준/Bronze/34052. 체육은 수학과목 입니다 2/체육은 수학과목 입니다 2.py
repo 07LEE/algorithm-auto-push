@@ -1,0 +1,1 @@
+print('Yes' if 300 + sum(int(input()) for _ in range(4)) <= 1800 else 'No')
