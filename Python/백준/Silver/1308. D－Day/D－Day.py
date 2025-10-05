@@ -1,12 +1,9 @@
-import datetime
-
-a, b, c = map(int, input().split())
-d, e, f = map(int, input().split())
-
-start_date = datetime.date(a, b, c)
-target_date = datetime.date(d, e, f)
-start_after_1000 = datetime.date(a + 1000, b, c)
-
-
-d_day = target_date - start_date
-print(f"D-{d_day.days}") if target_date < start_after_1000 else print('gg')
+from datetime import datetime
+y, m, d = map(int, input().split())
+z, n, e = map(int, input().split())
+current_date = datetime(y, m, d)
+target_date = datetime(z, n, e)
+if y+1000 < z or y+1000 == z and (m, d) <= (n, e):
+    print('gg')
+else :
+    print(f'D-{(target_date - current_date).days}') 
