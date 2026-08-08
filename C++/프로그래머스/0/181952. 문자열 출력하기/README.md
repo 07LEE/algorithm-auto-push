@@ -1,10 +1,10 @@
 # [level 0] 문자열 출력하기 - 181952 
 
-[문제 링크](https://school.programmers.co.kr/learn/courses/30/lessons/181952?language=cpp) 
+[문제 링크](https://school.programmers.co.kr/learn/courses/30/lessons/181952?language=ruby) 
 
 ### 성능 요약
 
-메모리: 4.76 MB, 시간: 1.14 ms
+메모리: 12.8 MB, 시간: 241.86 ms
 
 ### 구분
 
@@ -16,7 +16,7 @@
 
 ### 제출 일자
 
-2026년 07월 25일 12:01:41
+2026년 08월 09일 06:36:42
 
 ### 문제 설명
 
