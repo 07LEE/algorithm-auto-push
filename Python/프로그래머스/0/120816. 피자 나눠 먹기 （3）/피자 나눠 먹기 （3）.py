@@ -1,3 +1,4 @@
 def solution(slice, n):
-    answer = n//slice if n%slice == 0 else n//slice+1
+    import math
+    answer = math.ceil(n/slice)
     return answer
