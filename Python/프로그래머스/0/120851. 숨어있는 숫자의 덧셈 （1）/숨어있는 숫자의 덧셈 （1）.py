@@ -1,5 +1,6 @@
 def solution(my_string):
-    import re
-    n = str(re.sub(r'[^0-9]', '', my_string))
-    answer = sum([int(i) for i in str(n)])
+    answer = 0
+    for i in range(len(my_string)):
+        if my_string[i].isdigit():
+            answer += int(my_string[i])
     return answer
