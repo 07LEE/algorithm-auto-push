@@ -1,8 +1,7 @@
 def solution(s):
-    answer = s[0].upper() 
-    for i in range(1, len(s)):
-        if s[i-1] == " " and s[i] != " ":
-            answer += s[i].upper() 
-        else:
-            answer += s[i].lower()
+    answer = []
+    S = s.split(' ')
+    for i in S:
+           answer.append(i.capitalize())
+    answer = " ".join(answer)
     return answer
