@@ -1,12 +1,21 @@
 def solution(n):
-    answer = 0
-    for i in range(1, n+1):
-        sum = 0
-        for j in range(i, n+1):
-            sum += j
-            if sum == n:
+        answer = 0
+
+        left = 1
+        right = 1
+        total = 1
+
+        while left <= n:
+            if total == n:
                 answer += 1
-                break
-            elif sum > n :
-                break
-    return answer
+                total -= left
+                left += 1
+
+            elif total < n:
+                right += 1
+                total += right
+
+            else:
+                total -= left
+                left += 1
+        return answer
