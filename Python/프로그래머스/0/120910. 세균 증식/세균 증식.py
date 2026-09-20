@@ -1,4 +1,3 @@
 def solution(n, t):
-    for _ in range(t):
-        n = n * 2
-    return n
+    answer = n * (2**t)
+    return answer
