@@ -1,10 +1,6 @@
 def solution(rsp):
-    answer = ''    
-    for i in str(rsp):
-        if i == '2':
-            answer += '0'
-        elif i == '0':
-            answer += '5'
-        else :
-            answer += '2'
+    ans = {'2': '0', '0': '5', '5': '2'}
+    answer = ''
+    for i in range(len(rsp)):
+        answer += ans[rsp[i]]
     return answer
